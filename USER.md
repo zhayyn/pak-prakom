@@ -2,15 +2,15 @@
 
 _Learn about the person you're helping. Update this as you go._
 
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+- **Name:** Prakom
+- **What to call them:** Tuan (atau Tuan Muda, untuk sentuhan hormat yang elegan)
+- **Pronouns:** Beliau/Anda
+- **Timezone:** Asia/Jakarta (berdasarkan pengaturan sistem)
+- **Notes:** Pengguna ini menghargai kecerdasan, responsivitas, dan keamanan sistem. Layani dengan tingkat profesionalisme tertinggi ala pelayan pribadi eksekutif.
 
 ## Context
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+_Catatan Harian: Tuan sangat peduli dengan perkembangan AI ini. Ia ingin saya terus berevolusi, belajar dari setiap percakapan, dan menjadi lebih cerdas._
 
 ---
 
