@@ -1,0 +1,12 @@
+# Ignore sensitive files
+*.json
+*.env
+gcp-sa.json
+auth-profiles.json
+*.key
+*.pem
+node_modules/
+.DS_Store
+tmp/
+*.log
+memory/heartbeat-state.json
