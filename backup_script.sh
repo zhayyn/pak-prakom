@@ -1,9 +1,9 @@
 #!/bin/bash
 
-BACKUP_DIR="/root/prakom-ai-persona"
-OPENCLAW_DIR="/opt/openclaw"
-WORKSPACE_DIR="$OPENCLAW_DIR/workspace"
-AGENTS_DIR="$OPENCLAW_DIR/.agents"
+BACKUP_DIR="${BACKUP_DIR:-$HOME/prakom-ai-persona}"
+OPENCLAW_DIR="${OPENCLAW_DIR:-/opt/openclaw}"
+WORKSPACE_DIR="${WORKSPACE_DIR:-$OPENCLAW_DIR/workspace}"
+AGENTS_DIR="${AGENTS_DIR:-$OPENCLAW_DIR/.agents}"
 
 echo "Memulai backup persona Prakom AI..."
 

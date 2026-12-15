@@ -1,12 +1,19 @@
-# Ignore sensitive files
+# Environment secrets & credentials
+.env
+.env.*
+!.env.example
 *.json
-*.env
+!package.json
 gcp-sa.json
 auth-profiles.json
 *.key
 *.pem
+memory/heartbeat-state.json
+
+# Runtime & OS
 node_modules/
-.DS_Store
+__pycache__/
 tmp/
 *.log
-memory/heartbeat-state.json
+.DS_Store
+Thumbs.db
